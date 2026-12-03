@@ -16,7 +16,6 @@ ALGORITHM = "HS256"
 
 # Stripe
 STRIPE_API_KEY = os.getenv("STRIPE_SECRET_KEY") or os.getenv("STRIPE_API_KEY")
-print("DEBUG STRIPE KEY:", STRIPE_API_KEY)
 
 if not STRIPE_API_KEY:
     raise RuntimeError("STRIPE_SECRET_KEY or STRIPE_API_KEY is not set")
